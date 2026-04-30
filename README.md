@@ -11,7 +11,7 @@ I focus on building practical, end-to-end AI applications — from data ingestio
 - 🤖 Experimenting with multi-agent systems & LLM orchestration
 
 
-### llm-finance-rag ###
+### 📊 llm-finance-rag ###
 
 Built a Retrieval-Augmented Generation (RAG) system for financial Q&A
 Supports querying real financial documents (e.g., earnings reports)
@@ -26,7 +26,7 @@ Prompt engineering (CoT / few-shot / rule-based)
 
 Next step: Issues such as controlling the accuracy of AI responses and the precision of document retrieval. Additionally, the accuracy of prompts, as well as certain LoRa and reranking issues, need to be taken into account.
 
-### Warframe Discord Bot ###
+### 🤖 Warframe Discord Bot ###
 
 warframe_discord_bot
 Meanly because my own crow of people
@@ -41,7 +41,7 @@ Async architecture
 Local database (SQLite)
 Event monitoring system
 
-### Quant Research Toolkit ###
+### 📊 Quant Research Toolkit ###
 
 quant-research-toolkit
 
@@ -58,7 +58,7 @@ quant-research-toolkit
 Designed for rapid experimentation
 Future (Maybe): integrate with real-time trading + automation
 
-### Spotify Genre Classification
+### 📫 Spotify Genre Classification
 
 Spotify-Genre-Classification
 
