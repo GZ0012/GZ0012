@@ -70,15 +70,14 @@ Combines fun + data science thinking
 🔜 What's Coming Next
 ⚡ Full AI Data Automation System (Oncoming)
 
-### What's next?
-I'm currently designing a system that can:
-
+### 📊 data-analysis-agent ###
 📥 Automatically ingest raw data (documents, APIs, etc.)
 🧠 Process & analyze using LLM + ML models
 📊 Generate structured insights / reports
 🔁 Run fully automated workflows
 
 Goal: build a self-operating data analyst pipeline
+
 
 ## 🛠 Tech Stack
 
